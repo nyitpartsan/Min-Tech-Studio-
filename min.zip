@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Social Links</title>
+    <!-- Font Awesome Icons အတွက် Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #00f2fe;
+            margin-bottom: 15px;
+            box-shadow: 0 0 15px rgba(0, 242, 254, 0.5);
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .bio {
+            font-size: 0.9rem;
+            color: #bdc3c7;
+            margin-bottom: 30px;
+        }
+
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        /* Button Colors & Hover Effects */
+        .facebook {
+            background: #1877F2;
+        }
+        .facebook:hover {
+            background: #145dbf;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(24, 119, 242, 0.4);
+        }
+
+        .tiktok {
+            background: #010101;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .tiktok:hover {
+            background: #111111;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+        }
+
+        .telegram {
+            background: #0088cc;
+        }
+        .telegram:hover {
+            background: #0077b3;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 136, 204, 0.4);
+        }
+
+        .link-card i {
+            font-size: 1.3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- ပရိုဖိုင်ပုံ (src နေရာမှာ မိမိပုံ Link ထည့်နိုင်ပါတယ်) -->
+        <img src="/storage/emulated/0/Android/data/com.fazil.htmleditor/files/Documents/Mi studio.zip/media/images/mintechstudio.png" alt="Profile Picture" class="profile-img">
+        
+        <!-- အမည် သို့မဟုတ် Channel နာမည် -->
+        <h1>Min Tech Studio</h1>
+        <p class="bio">Welcome to my official social media links!</p>
+
+        <!-- Links များ -->
+        <div class="links-wrapper">
+            
+            <!-- Facebook Page -->
+            <a href="https://www.facebook.com/share/1KH23dawHv/" target="_blank" class="link-card facebook">
+                <i class="fab fa-facebook-f"></i> Facebook Page
+            </a>
+
+            <!-- TikTok Account -->
+            <a href="https://www.tiktok.com/@myat0615" target="_blank" class="link-card tiktok">
+                <i class="fab fa-tiktok"></i> TikTok Account
+            </a>
+
+            <!-- Telegram Channel -->
+            <a href="https://t.me/mintechstudio" target="_blank" class="link-card telegram">
+                <i class="fab fa-telegram-plane"></i> Telegram Channel
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>
